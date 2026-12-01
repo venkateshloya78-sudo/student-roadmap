@@ -1,0 +1,35 @@
+<svg width="32" height="32" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fav-bg" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="fav-cap" x1="12" y1="14" x2="36" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="fav-needle-l" x1="16" y1="36" x2="26" y2="18" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="fav-needle-r" x1="24" y1="30" x2="34" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="fav-road" x1="22" y1="36" x2="36" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <rect width="48" height="48" rx="10" fill="url(#fav-bg)" />
+  <path d="M24 10 L37 17 L25 24 L12 17 Z" fill="url(#fav-cap)" />
+  <path d="M22 36 C24 36 28 35 30 33 C33 30 31 28 34 26 C35.5 25 36.5 25 37 25.5 C36.2 27 34.5 29 32.5 31.5 C29.5 35 25 38 21.5 38 Z" fill="url(#fav-road)" opacity="0.9" />
+  <circle cx="26" cy="34" r="1.3" fill="#FFFFFF" />
+  <circle cx="34.5" cy="26" r="1.8" fill="#34D399" />
+  <path d="M16 35 L24 23.5 L24 12 Z" fill="url(#fav-needle-l)" />
+  <path d="M24 12 L34 14.5 L24 23.5 Z" fill="url(#fav-needle-r)" />
+  <circle cx="24" cy="23.5" r="2.5" fill="#0F172A" />
+  <circle cx="24" cy="23.5" r="1.2" fill="#38BDF8" />
+</svg>

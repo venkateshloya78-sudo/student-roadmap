@@ -1,0 +1,8 @@
+{
+  "name": "student-roadmap-monorepo",
+  "private": true,
+  "scripts": {
+    "build": "cd apps/web && npm install && npm run build",
+    "preview": "cd apps/web && npm run preview"
+  }
+}

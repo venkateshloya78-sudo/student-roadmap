@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trycloudflare.conservation_symphony_catalogue_inline.twa",
+      "sha256_cert_fingerprints": [
+        "1E:08:A9:03:AE:F9:C3:A7:21:51:0B:64:EC:76:4D:01:D3:D0:94:EB:95:41:61:B6:25:44:EA:8F:18:7B:59:53",
+        "9A:C1:9B:01:D5:3A:8F:82:3F:EC:0D:60:07:98:74:AA:97:D7:68:7B:0E:02:8A:48:79:95:74:DB:B1:E1:C3:64"
+      ]
+    }
+  }
+]
